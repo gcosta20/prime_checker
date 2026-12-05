@@ -1,0 +1,18 @@
+{
+  "name": "prime_checker",
+  "version": "1.0.0",
+  "description": "This package is used to verify prime numbers.",
+  "keywords": [
+    "prime",
+    "checker",
+    "is-prime",
+    "prime-numbers"
+  ],
+  "license": "MIT",
+  "author": "Greg C.",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.test.js"
+  }
+}
